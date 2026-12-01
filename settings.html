@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Account settings | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar"><div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="matches.html">Matches</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a><a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a><a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a></div>
+  </div></header>
+  <main><div class="container">
+    <div class="page-head"><h1>Account settings</h1><p>Manage student verification, password, blocks, and account deletion.</p></div>
+    <section class="panel appearance-panel"><h2>Appearance</h2><p>Choose the SkillSwap look that feels right. Your preference is saved in this browser.</p><label class="theme-setting"><span><strong>Dark mode</strong><small>Deep navy surfaces with vivid violet accents.</small></span><input id="themePreference" type="checkbox" role="switch" aria-label="Enable dark mode"><span class="theme-switch-track" aria-hidden="true"></span></label></section>
+    <section class="panel"><h2>Student verification</h2><p>Student verification is a separate manual college review and does not affect login. Sign-in only checks your account email and password. Email codes and secure document uploads are not configured; do not submit student ID images or numbers.</p><form id="verificationForm" class="form-grid"><div class="field"><label for="collegeEmail">College email</label><input id="collegeEmail" type="email" required maxlength="254"></div><div class="field"><label>&nbsp;</label><button class="btn btn-primary" type="submit">Request manual review</button></div></form><div id="verificationStatus" class="settings-list"></div></section>
+    <section class="panel"><h2>Change password</h2><form id="passwordForm" class="form-grid"><div class="field"><label for="currentPassword">Current password</label><input id="currentPassword" type="password" required autocomplete="current-password"></div><div class="field"><label for="newPassword">New password (at least 8 characters)</label><input id="newPassword" type="password" required minlength="8" autocomplete="new-password"></div><div class="field full"><button class="btn btn-primary" type="submit">Update password</button></div></form></section>
+    <section class="panel"><h2>Blocked accounts</h2><div id="blockedUsers" class="settings-list"><div class="empty">Loading…</div></div></section>
+    <section class="panel"><h2>Request account deletion</h2><p>Deletion requests are queued for administrator review. This prototype does not send email or instantly erase your account.</p><div id="deletionStatus" class="settings-list"></div><form id="deletionForm" class="form-grid"><div class="field full"><label for="deletionReason">Reason (optional)</label><textarea id="deletionReason" maxlength="1000"></textarea></div><div class="field full"><button class="btn btn-danger" type="submit">Request account deletion</button></div></form></section>
+  </div></main>
+  <div class="toast" id="toast" role="status"></div><script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

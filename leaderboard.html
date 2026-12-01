@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211A45">
+  <title>Leaderboard | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar"><div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="matches.html">Matches</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a><a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap</a><a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a></div>
+  </div></header>
+  <main><div class="container">
+    <section class="page-head"><span class="eyebrow">CELEBRATE THE COMMUNITY</span><h1>Good energy. <span class="gradient-text">Shared progress.</span></h1><p>Discover the students making learning happen across the community.</p></section>
+    <section class="panel leaderboard-page-panel">
+      <div class="leaderboard-toolbar">
+        <label class="field"><span>Rank by</span><select id="leaderboardMetric"><option value="teacher">Teaching</option><option value="learner">Learning</option><option value="active">Community activity</option><option value="rating">Reviews</option></select></label>
+        <label class="field"><span>Time range</span><select id="leaderboardPeriod"><option value="weekly">This week</option><option value="monthly" selected>This month</option><option value="all">All time</option></select></label>
+      </div>
+      <div class="leaderboard-list" id="leaderboardList" aria-live="polite"><div class="empty">Loading community rankings…</div></div>
+    </section>
+  </div></main>
+  <footer class="footer"><div class="container footer-inner"><div><a class="logo" href="index.html" style="color:white"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a><p>Your Skills. Your Community. Your Superpower.</p></div><div class="footer-links"><a href="explore.html">Explore</a><a href="about.html">About Us</a><a href="settings.html">Settings</a></div><p>© 2026 SkillSwap</p></div></footer>
+  <div class="toast" id="toast" role="status"></div><div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalContent"></div></div>
+  <script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

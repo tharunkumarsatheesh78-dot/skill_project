@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Administration | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar"><div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="navLinks"><a href="index.html">Home</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a><a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a><a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a></div>
+  </div></header>
+  <main><div class="container">
+    <div class="page-head"><h1>Administration</h1><p>Restricted to provisioned administrators. Actions are recorded in the admin activity log.</p></div>
+    <div id="adminMessage" role="status"></div>
+    <section class="panel"><h2>Platform overview</h2><div id="adminSummary" class="stats-grid"><div class="empty">Loading summary…</div></div></section>
+    <section class="panel"><h2>Campus Connect event review</h2><p class="admin-section-intro">Review student-submitted events before they are visible to the community.</p><div id="adminEventUpdates" class="admin-event-review-list"><div class="empty">Loading event updates…</div></div></section>
+    <section class="panel"><h2>Users</h2><div id="adminUsers" class="table-wrap"></div></section>
+    <section class="panel"><h2>Student verification requests</h2><div id="adminVerifications" class="settings-list"></div></section>
+    <section class="panel"><h2>Safety reports</h2><div id="adminReports" class="settings-list"></div></section>
+    <section class="panel"><h2>Account deletion requests</h2><div id="adminDeletions" class="settings-list"></div></section>
+    <section class="panel"><h2>Skill categories</h2><form id="categoryForm" class="inline-form"><input id="categoryName" required maxlength="80" placeholder="New category name"><button class="btn btn-primary" type="submit">Add category</button></form><div id="adminCategories" class="settings-list"></div></section>
+    <section class="panel"><h2>Credit adjustment</h2><form id="creditForm" class="form-grid"><div class="field"><label for="creditUserId">User ID</label><input id="creditUserId" type="number" min="1" required></div><div class="field"><label for="creditAmount">Credits (+/-)</label><input id="creditAmount" type="number" min="-1000" max="1000" required></div><div class="field full"><label for="creditReason">Reason</label><input id="creditReason" required maxlength="300"></div><div class="field full"><button class="btn btn-primary" type="submit">Apply adjustment</button></div></form></section>
+    <section class="panel"><h2>Credit transactions</h2><div id="adminCreditTransactions" class="table-wrap"></div></section>
+    <section class="panel"><h2>Recent sessions</h2><div id="adminSessions" class="table-wrap"></div></section>
+    <section class="panel"><h2>Administrator activity</h2><div id="adminActivity" class="settings-list"></div></section>
+  </div></main>
+  <div class="toast" id="toast" role="status"></div><script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

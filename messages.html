@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7957ff">
+  <title>Messages | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="matches.html">Matches</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a>
+        <a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a>
+        <a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a>
+      </div>
+    </div>
+  </header>
+  <main class="messages-page">
+    <div class="container">
+      <div class="messages-page-heading">
+        <div>
+          <span class="messages-eyebrow">SKILLSWAP · CONNECT</span>
+          <h1>Messages</h1>
+          <p>Keep your skill swaps moving.</p>
+        </div>
+        <a class="messages-find-link" href="explore.html">Find a student</a>
+      </div>
+      <div class="chat-layout" id="chatLayout">
+        <aside class="chat-sidebar" aria-label="Your conversations">
+          <div class="chat-list-heading">
+            <div>
+              <h2>Inbox</h2>
+              <p>Your student community</p>
+            </div>
+            <a class="chat-new-link" href="explore.html" aria-label="Find a student to message" title="Find a student">+</a>
+          </div>
+          <label class="chat-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="chatSearch" type="search" placeholder="Search conversations" autocomplete="off">
+          </label>
+          <div class="chat-list-label"><span>STUDENTS</span><span id="chatCount">0</span></div>
+          <div id="chatPeople" class="chat-people-list"></div>
+        </aside>
+        <section class="chat-main" aria-label="Conversation">
+          <header class="chat-header" id="chatHeader">
+            <button type="button" class="chat-back" data-chat-back aria-label="Back to conversations" title="Back to conversations">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <span class="chat-empty-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>
+            </span>
+            <div class="chat-header-copy">
+              <strong>Choose a conversation</strong>
+              <small>Your conversations stay in SkillSwap.</small>
+            </div>
+          </header>
+          <div class="chat-body" id="chatBody" aria-label="Conversation messages" aria-live="polite" aria-relevant="additions">
+            <div class="chat-empty-state">
+              <span class="chat-empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>
+              </span>
+              <strong>Your conversations</strong>
+              <p>Choose someone from your inbox or find a student to start a new chat.</p>
+              <a href="explore.html">Find a student</a>
+            </div>
+          </div>
+          <form class="chat-compose" id="chatForm" autocomplete="off">
+            <div class="chat-compose-field">
+              <label class="visually-hidden" for="chatInput">Write a message</label>
+              <input id="chatInput" placeholder="Write a message..." autocomplete="off" disabled>
+              <button class="chat-send-button" id="chatSendButton" type="submit" disabled>
+                <span>Send</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+            <small class="chat-compose-hint">Share something helpful. Keep it kind.</small>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="index.html" style="color:white"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+        <p>Learn. Teach. Swap Skills. — built for curious minds.</p>
+      </div>
+      <div class="footer-links">
+        <a href="explore.html">Explore</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+      </div>
+      <p>© 2026 SkillSwap · Student-powered learning</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalContent"></div></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

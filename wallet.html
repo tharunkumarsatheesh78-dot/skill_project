@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Credits and achievements | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar"><div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="matches.html">Matches</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a><a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a><a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a></div>
+  </div></header>
+  <main><div class="container">
+    <div class="page-head"><h1>Credits & community</h1><p>Credits are a peer-learning measure, not cash or a monetary balance.</p></div>
+    <section class="wallet-summary">
+      <article class="panel"><div class="mini-label">AVAILABLE CREDITS</div><strong id="walletBalance" class="wallet-number">—</strong><p id="walletReserved">Loading wallet…</p><a class="btn btn-primary btn-small" href="sessions.html">Book a learning session ↗</a></article>
+      <article class="panel"><h2>How credits work</h2><p>New accounts receive 30 one-time starter credits. A session reserves credits when requested, refunds them if declined or cancelled in advance, and awards teaching/learning credits after both participants confirm completion.</p></article>
+    </section>
+    <section class="panel"><h2>Credit history</h2><div id="creditTransactions" class="table-wrap"></div></section>
+    <section class="panel"><h2>Achievements</h2><div id="achievementList" class="achievement-grid"><div class="empty">Loading achievements…</div></div></section>
+    <section class="panel"><h2>Participation certificates</h2><div id="certificateList" class="settings-list"><div class="empty">Loading certificates…</div></div></section>
+    <section class="panel"><h2>Community leaderboard</h2><div class="form-grid leaderboard-filters">
+      <div class="field"><label for="leaderMetric">Rank by</label><select id="leaderMetric"><option value="teacher">Sessions taught</option><option value="learner">Sessions learned</option><option value="active">Learning activity</option><option value="rating">Average review</option></select></div>
+      <div class="field"><label for="leaderPeriod">Period</label><select id="leaderPeriod"><option value="monthly">Last 30 days</option><option value="weekly">Last 7 days</option><option value="all">All time</option></select></div>
+    </div><div id="leaderboard" class="leaderboard-list"><div class="empty">Loading rankings…</div></div></section>
+  </div></main>
+  <div class="toast" id="toast" role="status"></div><script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

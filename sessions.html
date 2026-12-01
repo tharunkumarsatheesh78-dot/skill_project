@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sessions | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar"><div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="matches.html">Matches</a></nav>
+    <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a><a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a><a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a></div>
+  </div></header>
+  <main><div class="container">
+    <div class="page-head"><h1>Learning sessions</h1><p>Schedule a peer session, confirm completion together, and earn credits.</p></div>
+    <section class="panel"><h2>Schedule a session</h2><form id="sessionForm" class="form-grid">
+      <div class="field"><label for="sessionTeacher">Teacher</label><select id="sessionTeacher" required></select></div>
+      <div class="field"><label for="sessionSkill">Skill</label><input id="sessionSkill" list="sessionSkills" required maxlength="80"><datalist id="sessionSkills"></datalist></div>
+      <div class="field"><label for="sessionStartsAt">Date and time</label><input id="sessionStartsAt" type="datetime-local" required></div>
+      <div class="field"><label for="sessionDuration">Duration</label><select id="sessionDuration"><option value="30">30 minutes</option><option value="60">60 minutes</option><option value="90">90 minutes</option><option value="120">120 minutes</option></select></div>
+      <div class="field full"><label for="sessionDescription">Plan (optional)</label><textarea id="sessionDescription" maxlength="1000" placeholder="What would you like to cover?"></textarea></div>
+      <div class="field full"><button class="btn btn-primary" type="submit">Request session ↗</button><small>Credits are reserved while a request is pending. The teacher must accept it.</small></div>
+    </form></section>
+    <section class="panel"><h2>Your sessions</h2><div id="sessionList" class="session-list"><div class="empty">Loading sessions…</div></div></section>
+  </div></main>
+  <div class="toast" id="toast" role="status"></div><div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalContent"></div></div><script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

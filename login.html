@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#7957ff">
+  <title>Log in | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="matches.html">Matches</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline btn-small" href="login.html" id="navLogin">Log in</a>
+        <a class="btn btn-primary btn-small" href="signup.html" id="navJoin">Join SkillSwap ↗</a>
+        <a class="btn btn-soft btn-small" href="dashboard.html" id="navDashboard" style="display:none">My space</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="login-content">
+        <div class="page-head">
+          <h1>Welcome <span class="gradient-text">back.</span></h1>
+          <p>Log in to your SkillSwap student account.</p>
+        </div>
+        <aside class="login-auth-note">
+          <strong>How sign-in verification works</strong>
+          <p>We check your account email and password before opening your session. College verification is a separate manual review in Account Settings and is not required to log in. No email code is sent.</p>
+        </aside>
+        <form class="form-card" id="loginForm">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="loginEmail">Email address</label>
+              <input id="loginEmail" type="email" autocomplete="username" required placeholder="you@college.edu">
+            </div>
+            <div class="field full">
+              <label for="loginPassword">Password</label>
+              <input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Your password">
+            </div>
+            <div class="field full">
+              <button class="btn btn-primary" id="loginSubmit" type="submit">Log in ↗</button>
+              <p style="font-size:10px;color:var(--muted)">New here? <a href="signup.html" style="color:var(--purple);font-weight:800">Create an account</a></p>
+            </div>
+            <p id="loginStatus" class="login-status" role="status" aria-live="polite" hidden></p>
+            <div class="field full" style="background:#f5f2ff;padding:13px;border-radius:11px">
+              <b style="font-size:10px">Demo account</b>
+              <small style="font-size:10px;color:var(--muted)">Email: rubesh@skillswap.demo · Password: 123456</small>
+              <button type="button" class="btn btn-soft btn-small" id="fillDemo" style="margin-top:9px">Use demo login</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="index.html" style="color:white"><span class="logo-mark">↔</span><span>skill<em>swap</em></span></a>
+        <p>Learn. Teach. Swap Skills. — built for curious minds.</p>
+      </div>
+      <div class="footer-links">
+        <a href="explore.html">Explore</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+      </div>
+      <p>© 2026 SkillSwap · Student-powered learning</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalContent"></div></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
